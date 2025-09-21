@@ -1,0 +1,15 @@
+# k8s/deployment.yaml
+apiVersion: apps/v1
+kind: Deployment
+metadata: { name: ems-server }
+spec:
+  replicas: 2
+  selector: { matchLabels: { app: ems-server }}
+  template:
+    metadata: { labels: { app: ems-server }}
+    spec:
+      containers:
+        - name: server
+          image: ems_server:latest
+          ports: [{ containerPort: 5000 }]
+          envFrom: [{ secretRef: { name: ems-secrets }}]

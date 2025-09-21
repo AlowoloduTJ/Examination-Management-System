@@ -1,0 +1,9 @@
+// client/src/styles/theme.js
+import { createGlobalStyle } from 'styled-components';
+
+export const GlobalStyle = createGlobalStyle`
+  body { margin:0; font-family:'Segoe UI',sans-serif; background:#f4f6f8; }
+  input,textarea,select,button { font-size:1rem; margin:.5rem 0; padding:.5rem; }
+  button { background:#0052cc; color:#fff; border:none; border-radius:4px; cursor:pointer; }
+  button:hover { background:#0041a8; }
+`;

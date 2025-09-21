@@ -1,0 +1,7 @@
+# k8s/service.yaml
+apiVersion: v1
+kind: Service
+metadata: { name: ems-server-svc }
+spec:
+  selector: { app: ems-server }
+  ports: [{ port: 5000, targetPort: 5000 }]
